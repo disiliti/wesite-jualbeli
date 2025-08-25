@@ -1,0 +1,6 @@
+:root { --radius: 1rem; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+.card { border-radius: var(--radius); }
+.card img { object-fit: cover; height: 180px; }
+.navbar-brand { letter-spacing: .3px; }
+.btn { border-radius: .75rem; }
